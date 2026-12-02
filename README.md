@@ -43,7 +43,7 @@ A solução reúne **47.339 estabelecimentos** e **206.717 vínculos ativos** do
 
 | Entrega | Descrição | Acesso |
 |---|---|---|
-| **Painel Power BI** | Versão final do painel, com 4 páginas, filtros e mapa | [Abrir pasta](Power-BI) · [Baixar .pbix](Power-BI/Sprint3/SPRINT%203%20-%20FINAL.pbix) |
+| **Painel Power BI** | Versão final do painel, com 4 páginas, filtros e mapa | [Abrir painel online](https://app.powerbi.com/view?r=eyJrIjoiODBhMGE2ZGQtN2RjMi00NmU0LTgzZDItNWUwNDUyOGFjNmE0IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9) · [Baixar .pbix](Power-BI/Sprint3/SPRINT%203%20-%20FINAL.pbix) |
 | **Base de dados** | Base tratada da RAIS filtrada para São José dos Campos | [Abrir pasta](Base-de-Dados-SJC) · [Baixar .xlsx](Base-de-Dados-SJC/base_rais_sjc.xlsx) |
 | **Código Python** | Notebook que gera a base tratada a partir da RAIS | [Abrir pasta](Codigo-Python) · [Abrir no Colab](https://colab.research.google.com/github/rianeduzz/VisionMap/blob/main/Codigo-Python/rais_sjc_colab.ipynb) |
 | **Relatório final** | Documentação completa e passo a passo para replicação | [Abrir PDF](VisionMap-Docs/VisionMap_Relatorio_Final.pdf) |
@@ -56,8 +56,7 @@ A solução reúne **47.339 estabelecimentos** e **206.717 vínculos ativos** do
 ## Como Usar
 
 **Consultar o painel**
-1. Baixe o arquivo [`SPRINT 3 - FINAL.pbix`](Power-BI/Sprint3/SPRINT%203%20-%20FINAL.pbix).
-2. Abra no **Power BI Desktop** (gratuito, para Windows). Os dados já estão carregados no arquivo.
+1. Acesse o [painel online](https://app.powerbi.com/view?r=eyJrIjoiODBhMGE2ZGQtN2RjMi00NmU0LTgzZDItNWUwNDUyOGFjNmE0IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9). Ele abre direto no navegador, sem login e sem instalar nada.
 
 **Consultar a base de dados**
 1. Baixe o arquivo [`base_rais_sjc.xlsx`](Base-de-Dados-SJC/base_rais_sjc.xlsx).
